@@ -1,6 +1,15 @@
 {
-  "lastChecked": "2026-12-05T14:25:12.787307+00:00",
+  "lastChecked": "2026-12-06T14:27:33.612654+00:00",
   "dailyChecks": [
+    {
+      "date": "2026-12-06",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
+      "sources": 12,
+      "unchanged": 11,
+      "changed": 1,
+      "baselined": 0,
+      "failed": 0
+    },
     {
       "date": "2026-12-05",
       "checkedAt": "2026-12-05T14:25:12.787307+00:00",
@@ -183,6 +192,20 @@
     }
   ],
   "events": [
+    {
+      "id": "change-muni_ped_admissions-f660ebd10270",
+      "date": "2026-12-06",
+      "type": "changed",
+      "severity": "high",
+      "programs": [
+        "muni-ped-combined",
+        "muni-ped-fulltime"
+      ],
+      "title": "Official source changed · MUNI PdF · NMgr admissions hub",
+      "detail": "Added/edited: Výborná spolupráce studentů a vyučujících, p | Added/edited: studijní oddělen",
+      "sourceId": "muni_ped_admissions",
+      "requiresReview": true
+    },
     {
       "id": "change-muni_ped_admissions-dc38ea2582a6",
       "date": "2026-12-05",
@@ -718,73 +741,73 @@
   "sourceStatuses": {
     "ujep_offer": {
       "state": "unchanged",
-      "checkedAt": "2026-12-05T14:25:12.787307+00:00",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
       "http": "ok",
       "sha256": "7b9709d36f2057ef781eab76f6b8383ea2043a42eb94bf9a2e0404d31f3f12b6"
     },
     "ujep_admissions": {
-      "state": "changed",
-      "checkedAt": "2026-12-05T14:25:12.787307+00:00",
+      "state": "unchanged",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
       "http": "ok",
       "sha256": "beea99e7b06d7f1f2f7dce0069c96abbfe395fc1a1806ea855f540ff876c013b"
     },
     "ujep_2026": {
       "state": "unchanged",
-      "checkedAt": "2026-12-05T14:25:12.787307+00:00",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
       "http": "ok",
       "sha256": "e13b3e98230485f7fa4016a342edfaff665e5e0e1e317fd7588cf7114f12cd71"
     },
     "ujep_schedule": {
       "state": "unchanged",
-      "checkedAt": "2026-12-05T14:25:12.787307+00:00",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
       "http": "ok",
       "sha256": "08365f5a79a5a9b6aee84edc2419f7ff9b85c078678c6bed812272c16318ebe9"
     },
     "tul_program": {
       "state": "unchanged",
-      "checkedAt": "2026-12-05T14:25:12.787307+00:00",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
       "http": "ok",
       "sha256": "bfd3a3215174303478b36de80a02cf2f34d81cbd71d5cd5e32ffc791be2857cf"
     },
     "tul_admissions": {
-      "state": "changed",
-      "checkedAt": "2026-12-05T14:25:12.787307+00:00",
+      "state": "unchanged",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
       "http": "ok",
       "sha256": "3fe2e12c68f0889087816b403ac3c48da11602f3985a329c2e07da77bc7f7926"
     },
     "upol_2027": {
       "state": "unchanged",
-      "checkedAt": "2026-12-05T14:25:12.787307+00:00",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
       "http": "ok",
       "sha256": "656615c93ac38546e78419b531b2c21f54534c2ea7f044aca30d93ae92f93ff7"
     },
     "upol_admissions": {
       "state": "unchanged",
-      "checkedAt": "2026-12-05T14:25:12.787307+00:00",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
       "http": "ok",
       "sha256": "c797b33de75395939f21f5693741ad27348b474aeccac73aa04f216c1a94b3cb"
     },
     "upol_english": {
       "state": "unchanged",
-      "checkedAt": "2026-12-05T14:25:12.787307+00:00",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
       "http": "ok",
       "sha256": "6341bf727241086454bbec46f024b271a719c08e4ad6436215cfb9438ff968d6"
     },
     "muni_ped": {
       "state": "unchanged",
-      "checkedAt": "2026-12-05T14:25:12.787307+00:00",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
       "http": "ok",
       "sha256": "dd11cb8ec2e3ea3cc9bf9fc9f5cb1854a7cef5e1fef06b697888f71fe0783634"
     },
     "muni_ped_admissions": {
       "state": "changed",
-      "checkedAt": "2026-12-05T14:25:12.787307+00:00",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
       "http": "ok",
-      "sha256": "dc38ea2582a694ed2be2326f0ecaf8a4d9267303e7c4d9da0ede9e63de030473"
+      "sha256": "f660ebd10270bc3e04b8fa6b93100ef32dfa27734c32d917244bd65e7e61a9a1"
     },
     "muni_ff": {
       "state": "unchanged",
-      "checkedAt": "2026-12-05T14:25:12.787307+00:00",
+      "checkedAt": "2026-12-06T14:27:33.612654+00:00",
       "http": "ok",
       "sha256": "e6d8721c037154b4add80c10f30ecaa592e1e165818334270619cf97ccea9b80"
     }
