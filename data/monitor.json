@@ -1,6 +1,15 @@
 {
-  "lastChecked": "2026-12-16T16:00:17.265080+00:00",
+  "lastChecked": "2026-12-17T11:43:06.747421+00:00",
   "dailyChecks": [
+    {
+      "date": "2026-12-17",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
+      "sources": 12,
+      "unchanged": 10,
+      "changed": 2,
+      "baselined": 0,
+      "failed": 0
+    },
     {
       "date": "2026-12-16",
       "checkedAt": "2026-12-16T16:00:17.265080+00:00",
@@ -282,6 +291,34 @@
     }
   ],
   "events": [
+    {
+      "id": "change-muni_ped_admissions-4affbcce9ef5",
+      "date": "2026-12-17",
+      "type": "changed",
+      "severity": "high",
+      "programs": [
+        "muni-ped-combined",
+        "muni-ped-fulltime"
+      ],
+      "title": "Official source changed · MUNI PdF · NMgr admissions hub",
+      "detail": "Added/edited: Studium na Masarykově univerzitě bylo krásn | Added/edited: . Užila jsem si ho, byla jsem na svou univerzitu hrdá, cítila jsem se součástí toho celku",
+      "sourceId": "muni_ped_admissions",
+      "requiresReview": true
+    },
+    {
+      "id": "change-tul_program-b95ad22ca7cf",
+      "date": "2026-12-17",
+      "type": "changed",
+      "severity": "high",
+      "programs": [
+        "tul-combined",
+        "tul-fulltime"
+      ],
+      "title": "Official source changed · TUL · teacher-training programme",
+      "detail": "Removed: N0114A300106  | Removed: Navazující ",
+      "sourceId": "tul_program",
+      "requiresReview": true
+    },
     {
       "id": "change-muni_ped_admissions-1fd50e8cdb2a",
       "date": "2026-12-16",
@@ -985,73 +1022,73 @@
   "sourceStatuses": {
     "ujep_offer": {
       "state": "unchanged",
-      "checkedAt": "2026-12-16T16:00:17.265080+00:00",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
       "http": "ok",
       "sha256": "7b9709d36f2057ef781eab76f6b8383ea2043a42eb94bf9a2e0404d31f3f12b6"
     },
     "ujep_admissions": {
       "state": "unchanged",
-      "checkedAt": "2026-12-16T16:00:17.265080+00:00",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
       "http": "ok",
       "sha256": "beea99e7b06d7f1f2f7dce0069c96abbfe395fc1a1806ea855f540ff876c013b"
     },
     "ujep_2026": {
       "state": "unchanged",
-      "checkedAt": "2026-12-16T16:00:17.265080+00:00",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
       "http": "ok",
       "sha256": "e13b3e98230485f7fa4016a342edfaff665e5e0e1e317fd7588cf7114f12cd71"
     },
     "ujep_schedule": {
       "state": "unchanged",
-      "checkedAt": "2026-12-16T16:00:17.265080+00:00",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
       "http": "ok",
       "sha256": "08365f5a79a5a9b6aee84edc2419f7ff9b85c078678c6bed812272c16318ebe9"
     },
     "tul_program": {
-      "state": "unchanged",
-      "checkedAt": "2026-12-16T16:00:17.265080+00:00",
+      "state": "changed",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
       "http": "ok",
-      "sha256": "bfd3a3215174303478b36de80a02cf2f34d81cbd71d5cd5e32ffc791be2857cf"
+      "sha256": "b95ad22ca7cf19100454042e82b4e9c01a2102d876f41fc8efdff28fdd452af9"
     },
     "tul_admissions": {
       "state": "unchanged",
-      "checkedAt": "2026-12-16T16:00:17.265080+00:00",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
       "http": "ok",
       "sha256": "3fe2e12c68f0889087816b403ac3c48da11602f3985a329c2e07da77bc7f7926"
     },
     "upol_2027": {
       "state": "unchanged",
-      "checkedAt": "2026-12-16T16:00:17.265080+00:00",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
       "http": "ok",
       "sha256": "656615c93ac38546e78419b531b2c21f54534c2ea7f044aca30d93ae92f93ff7"
     },
     "upol_admissions": {
       "state": "unchanged",
-      "checkedAt": "2026-12-16T16:00:17.265080+00:00",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
       "http": "ok",
       "sha256": "c797b33de75395939f21f5693741ad27348b474aeccac73aa04f216c1a94b3cb"
     },
     "upol_english": {
       "state": "unchanged",
-      "checkedAt": "2026-12-16T16:00:17.265080+00:00",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
       "http": "ok",
       "sha256": "6341bf727241086454bbec46f024b271a719c08e4ad6436215cfb9438ff968d6"
     },
     "muni_ped": {
       "state": "unchanged",
-      "checkedAt": "2026-12-16T16:00:17.265080+00:00",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
       "http": "ok",
       "sha256": "ea22e9741ca283a484aafb620d76eb97e8b3533bf9466af1e8db37cba224d723"
     },
     "muni_ped_admissions": {
       "state": "changed",
-      "checkedAt": "2026-12-16T16:00:17.265080+00:00",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
       "http": "ok",
-      "sha256": "1fd50e8cdb2aa114a1a7daf18093070609d930adf5976785e4d52b189a18e5e2"
+      "sha256": "4affbcce9ef5bb08178630f3ccd9af2af254ff2520881ffed0980f5bad95dd89"
     },
     "muni_ff": {
       "state": "unchanged",
-      "checkedAt": "2026-12-16T16:00:17.265080+00:00",
+      "checkedAt": "2026-12-17T11:43:06.747421+00:00",
       "http": "ok",
       "sha256": "e2f258dcb5116da86cefda4b3dc8253675414d6ca717ba0802f92a42c75712cb"
     }
