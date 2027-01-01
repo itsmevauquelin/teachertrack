@@ -1,6 +1,15 @@
 {
-  "lastChecked": "2026-12-31T13:10:32.139838+00:00",
+  "lastChecked": "2027-01-01T13:42:55.315569+00:00",
   "dailyChecks": [
+    {
+      "date": "2027-01-01",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
+      "sources": 12,
+      "unchanged": 9,
+      "changed": 3,
+      "baselined": 0,
+      "failed": 0
+    },
     {
       "date": "2026-12-31",
       "checkedAt": "2026-12-31T13:10:32.139838+00:00",
@@ -417,6 +426,48 @@
     }
   ],
   "events": [
+    {
+      "id": "change-muni_ff-d981d0897597",
+      "date": "2027-01-01",
+      "type": "changed",
+      "severity": "high",
+      "programs": [
+        "muni-ff-combined",
+        "muni-ff-fulltime"
+      ],
+      "title": "Official source changed · MUNI FF · upper-secondary English teaching",
+      "detail": "Added/edited: Podat přihlášku Přijímací řízení do navazujících magisterských programů - akad.rok 2027/2028 (zahájení: podzim 2027)  | Added/edited:  podání",
+      "sourceId": "muni_ff",
+      "requiresReview": true
+    },
+    {
+      "id": "change-muni_ped_admissions-49b2369f85af",
+      "date": "2027-01-01",
+      "type": "changed",
+      "severity": "high",
+      "programs": [
+        "muni-ped-combined",
+        "muni-ped-fulltime"
+      ],
+      "title": "Official source changed · MUNI PdF · NMgr admissions hub",
+      "detail": "Added/edited: Milí uchazeči, milé uchazečky, před podáním a zaplacením e-přihlá | Added/edited: ky si prosím ověřte příbuznost",
+      "sourceId": "muni_ped_admissions",
+      "requiresReview": true
+    },
+    {
+      "id": "change-muni_ped-cad77a904052",
+      "date": "2027-01-01",
+      "type": "changed",
+      "severity": "high",
+      "programs": [
+        "muni-ped-combined",
+        "muni-ped-fulltime"
+      ],
+      "title": "Official source changed · MUNI PdF · primary/lower secondary English teaching",
+      "detail": "Added/edited: Podat přihlášku Přijímací řízení do navazujících magisterských programů - akad.rok 2027/2028 (zahájení: podzim 2027)  | Added/edited:  podání",
+      "sourceId": "muni_ped",
+      "requiresReview": true
+    },
     {
       "id": "change-muni_ped_admissions-7e42d36f0ba0",
       "date": "2026-12-31",
@@ -1344,75 +1395,75 @@
   "sourceStatuses": {
     "ujep_offer": {
       "state": "unchanged",
-      "checkedAt": "2026-12-31T13:10:32.139838+00:00",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
       "http": "ok",
       "sha256": "7b9709d36f2057ef781eab76f6b8383ea2043a42eb94bf9a2e0404d31f3f12b6"
     },
     "ujep_admissions": {
       "state": "unchanged",
-      "checkedAt": "2026-12-31T13:10:32.139838+00:00",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
       "http": "ok",
       "sha256": "beea99e7b06d7f1f2f7dce0069c96abbfe395fc1a1806ea855f540ff876c013b"
     },
     "ujep_2026": {
       "state": "unchanged",
-      "checkedAt": "2026-12-31T13:10:32.139838+00:00",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
       "http": "ok",
       "sha256": "e13b3e98230485f7fa4016a342edfaff665e5e0e1e317fd7588cf7114f12cd71"
     },
     "ujep_schedule": {
       "state": "unchanged",
-      "checkedAt": "2026-12-31T13:10:32.139838+00:00",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
       "http": "ok",
       "sha256": "08365f5a79a5a9b6aee84edc2419f7ff9b85c078678c6bed812272c16318ebe9"
     },
     "tul_program": {
       "state": "unchanged",
-      "checkedAt": "2026-12-31T13:10:32.139838+00:00",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
       "http": "ok",
       "sha256": "bfd3a3215174303478b36de80a02cf2f34d81cbd71d5cd5e32ffc791be2857cf"
     },
     "tul_admissions": {
       "state": "unchanged",
-      "checkedAt": "2026-12-31T13:10:32.139838+00:00",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
       "http": "ok",
       "sha256": "3fe2e12c68f0889087816b403ac3c48da11602f3985a329c2e07da77bc7f7926"
     },
     "upol_2027": {
       "state": "unchanged",
-      "checkedAt": "2026-12-31T13:10:32.139838+00:00",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
       "http": "ok",
       "sha256": "656615c93ac38546e78419b531b2c21f54534c2ea7f044aca30d93ae92f93ff7"
     },
     "upol_admissions": {
       "state": "unchanged",
-      "checkedAt": "2026-12-31T13:10:32.139838+00:00",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
       "http": "ok",
       "sha256": "c797b33de75395939f21f5693741ad27348b474aeccac73aa04f216c1a94b3cb"
     },
     "upol_english": {
       "state": "unchanged",
-      "checkedAt": "2026-12-31T13:10:32.139838+00:00",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
       "http": "ok",
       "sha256": "6341bf727241086454bbec46f024b271a719c08e4ad6436215cfb9438ff968d6"
     },
     "muni_ped": {
-      "state": "unchanged",
-      "checkedAt": "2026-12-31T13:10:32.139838+00:00",
+      "state": "changed",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
       "http": "ok",
-      "sha256": "ea22e9741ca283a484aafb620d76eb97e8b3533bf9466af1e8db37cba224d723"
+      "sha256": "cad77a90405269aa92bf19f5003050b13619c52955d99fe619ab71e35757654d"
     },
     "muni_ped_admissions": {
       "state": "changed",
-      "checkedAt": "2026-12-31T13:10:32.139838+00:00",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
       "http": "ok",
-      "sha256": "7e42d36f0ba0640bbfdfbd6a194e226e1d86e69678971d8a29fd301f5e93638b"
+      "sha256": "49b2369f85afb9688b3373ee2630bcaa9e0ec9f2643db4d9d4d819db8cda29a5"
     },
     "muni_ff": {
-      "state": "unchanged",
-      "checkedAt": "2026-12-31T13:10:32.139838+00:00",
+      "state": "changed",
+      "checkedAt": "2027-01-01T13:42:55.315569+00:00",
       "http": "ok",
-      "sha256": "e2f258dcb5116da86cefda4b3dc8253675414d6ca717ba0802f92a42c75712cb"
+      "sha256": "d981d08975971ffa4cc4cd6ac0398d46814109aec6dd34e364e0c22fbb95321c"
     }
   }
 }
